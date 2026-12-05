@@ -1,0 +1,6 @@
+{
+  "name": "AetherCut Studio",
+  "description": "Professional AI Video Editor, Motion Graphics Studio, and Music Beat Synchronization Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
